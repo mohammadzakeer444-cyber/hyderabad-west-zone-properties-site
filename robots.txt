@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hyderabad-west-zone-properties.mohammadzakeer444.workers.dev/sitemap.xml
